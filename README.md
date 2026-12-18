@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jabez Kassa</h1>
-<h3 align="center">A passionate Generative AI Engineer</h3>
+<h3 align="center">Data & AI Engineer</h3>
 
 - 🔭 I’m currently working on [ozoneprojects](https://ozoneproject.com/)
 
@@ -10,6 +10,12 @@
 - 📫 How to reach me **jabezkassa2022@gmail.com**
 
 - 📄 Know about my experiences [LinkedIn link](https://www.linkedin.com/in/jabez-kassa-37b743193/)
+
+## Professional GitHub Contributions
+
+My professional development work at Ozone is carried out using a separate GitHub account, [@Jabez-ozone](https://github.com/Jabez-ozone). The work repositories are private and are not publicly accessible. The chart below shows only contribution activity available from the public profile, not company source code or repository contents.
+
+[![Professional GitHub contribution calendar](https://ghchart.rshah.org/Jabez-ozone)](https://github.com/Jabez-ozone)
 
 <h3 align="center">My Top Projects</h3>
 
