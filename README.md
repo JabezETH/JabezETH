@@ -22,8 +22,8 @@ My professional development work at Ozone is carried out using a separate GitHub
 - **[Bible Study MCP App](https://github.com/JabezETH/bible-study-tool-mcp-app)** — An interactive Bible research app using MCP, with genealogy graphs, Hebrew and Greek word studies, and Gospel-parallel comparisons. Built with Cloudflare Workers and Neon Postgres.
 - **[STEPBible Data Loader](https://github.com/JabezETH/stepbible-neon-loader)** — Python data ingestion pipelines that integrate open Bible datasets into PostgreSQL, including original-language lexicons, morphology, people, places and verse-level relationships.
 
-- **Personal Finance App** — Automated transaction tracking. *(Private repository)*
-- **Bole Delivery** — A 3D bicycle delivery game set in Addis Ababa. *(Private repository)*
+- **[Personal Finance App](https://github.com/JabezETH/personal_finance_managment_app)** — Automated transaction tracking. *(Private repository)*
+- **[Bole Delivery](https://github.com/JabezETH/bole-road)** — A 3D bicycle delivery game set in Addis Ababa. *(Private repository)*
 
 ## Earlier Featured Projects
 
