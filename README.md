@@ -17,7 +17,12 @@ My professional development work at Ozone is carried out using a separate GitHub
 
 [![Professional GitHub contribution calendar](https://ghchart.rshah.org/Jabez-ozone)](https://github.com/Jabez-ozone)
 
-<h3 align="center">My Top Projects</h3>
+## Current Personal Projects
+
+- **[Bible Study MCP App](https://github.com/JabezETH/bible-study-tool-mcp-app)** — An interactive Bible research app using MCP, with genealogy graphs, Hebrew and Greek word studies, and Gospel-parallel comparisons. Built with Cloudflare Workers and Neon Postgres.
+- **[STEPBible Data Loader](https://github.com/JabezETH/stepbible-neon-loader)** — Python data ingestion pipelines that integrate open Bible datasets into PostgreSQL, including original-language lexicons, morphology, people, places and verse-level relationships.
+
+## Earlier Featured Projects
 
 1. [Semantic-Image-and-Text-Alignment](https://github.com/JabezETH/Semantic-Image-and-Text-Alignment)
 - Developed an advertising frame that achieves a high engagement rate and click-through rate, utilizing the
