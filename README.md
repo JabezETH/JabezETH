@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [ozoneprojects](https://ozoneproject.com/)
 
-- 👨‍💻 My projects are available at [https://sites.google.com/view/jabezkassa/home?authuser=0](https://sites.google.com/view/jabezkassa/home?authuser=0)
+- 👨‍💻 My projects are available at [jabezkassa.com](https://jabezkassa.com)
 
 - 📝 I regularly write articles on [https://medium.com/@jabezkassa2022](https://medium.com/@jabezkassa2022)
 
